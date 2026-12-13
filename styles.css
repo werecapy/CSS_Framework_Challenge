@@ -18,7 +18,8 @@
         display: grid;
         min-height: 100vh;
         place-items: center;
-        cursor: url('assets/cursor.svg') 0 0, auto;
+        /*Prompt: Cursor is not working on public deploy of netlify*/
+        cursor: url('assets/cursor.png') 0 0, auto;
         /*Canonical url for image: https: //cangbacang.artstation.com/projects/GXYYaz Image modeled by: Ainul Fikri Abdul Matin*/
         font-family: "Quantico", sans-serif;
     }
