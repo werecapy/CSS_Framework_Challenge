@@ -8,6 +8,9 @@
     html, body {
         margin: 0;
         padding: 0;
+        /*Prompt: Cursor is not working on public deploy of netlify*/
+        cursor: url('assets/cursor.png') 0 0, auto;
+        /*Canonical url for image: https: //cangbacang.artstation.com/projects/GXYYaz Image modeled by: Ainul Fikri Abdul Matin*/
     }
 
 
@@ -18,9 +21,6 @@
         display: grid;
         min-height: 100vh;
         place-items: center;
-        /*Prompt: Cursor is not working on public deploy of netlify*/
-        cursor: url('assets/cursor.png') 0 0, auto;
-        /*Canonical url for image: https: //cangbacang.artstation.com/projects/GXYYaz Image modeled by: Ainul Fikri Abdul Matin*/
         font-family: "Quantico", sans-serif;
     }
 }
