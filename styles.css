@@ -9,7 +9,7 @@
         margin: 0;
         padding: 0;
         /*Prompt: Cursor is not working on public deploy of netlify*/
-        cursor: url('assets/cursor.png') 0 0, auto;
+        cursor: url('assets/cursor.png') 0 0, pointer;
         /*Canonical url for image: https: //cangbacang.artstation.com/projects/GXYYaz Image modeled by: Ainul Fikri Abdul Matin*/
     }
 
