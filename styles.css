@@ -8,9 +8,6 @@
     html, body {
         margin: 0;
         padding: 0;
-        /*Prompt: Cursor is not working on public deploy of netlify*/
-        cursor: url('assets/cursor.png') 0 0, pointer;
-        /*Canonical url for image: https: //cangbacang.artstation.com/projects/GXYYaz Image modeled by: Ainul Fikri Abdul Matin*/
     }
 
 
@@ -76,4 +73,16 @@ button {
     font-family: "Quantico", sans-serif;
     font-weight: 700;
     font-style: italic;
+}
+
+#gundam {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 32px;
+    height: 32px;
+    z-index: 9999;
+    pointer-events: none;
+    /* lets clicks pass through to the button */
 }
